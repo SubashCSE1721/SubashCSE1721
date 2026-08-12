@@ -6,6 +6,7 @@
 
 <div align="center">
 
+[![GitHub](https://img.shields.io/badge/─%20GitHub%20─-0a1628?style=for-the-badge&logo=github&logoColor=4f9eff)](https://github.com/SubashCSE1721)&nbsp;
 [![LinkedIn](https://img.shields.io/badge/─%20LinkedIn%20─-0a1628?style=for-the-badge&logo=linkedin&logoColor=4f9eff)](https://www.linkedin.com/in/subash-m-0a62a0214)&nbsp;
 [![Gmail](https://img.shields.io/badge/─%20Email%20─-0a1628?style=for-the-badge&logo=gmail&logoColor=4f9eff)](mailto:msubash45678@gmail.com)&nbsp;
 [![Portfolio](https://img.shields.io/badge/─%20Portfolio%20─-0a1628?style=for-the-badge&logo=vercel&logoColor=4f9eff)](https://subash-advanced-portfolio.vercel.app/)&nbsp;
@@ -149,9 +150,9 @@ Selenium-driven outreach tool that handles bulk messaging workflows end-to-end. 
 
 | Repo | What it does | Stack |
 |------|-------------|-------|
-| [**HandWrittenDigitRecognizer**](https://github.com/SubashCSE1721/HandWrittenDigitRecognizer) | CNN trained on MNIST for digit classification | `Python` `Keras` `Deep Learning` |
-| [**ImageRecognizer**](https://github.com/SubashCSE1721/ImageRecognizer) | Browser-based image classification, zero backend | `JavaScript` `HTML` `CSS` |
-| [**Hepatitis**](https://github.com/SubashCSE1721/Hepatitis) | ML classifier for hepatitis outcome prediction | `Python` `Scikit-learn` |
+| [**TaskFlowApi**](https://github.com/SubashCSE1721/TaskFlowApi) | RESTful task-management API with Repository pattern, DI, and Swagger docs | `C#` `ASP.NET Core Web API` `EF Core` |
+| [**InventoryLinqDemo**](https://github.com/SubashCSE1721/InventoryLinqDemo) | LINQ-driven inventory service — filtering, grouping, aggregation — with 9 xUnit tests | `C#` `LINQ` `xUnit` |
+| [**SeleniumTestAutomation**](https://github.com/SubashCSE1721/SeleniumTestAutomation) | Page Object Model test suite, 11 tests, wired to a GitHub Actions CI pipeline | `Selenium WebDriver` `NUnit` `CI/CD` |
 
 <br/>
 
@@ -185,7 +186,6 @@ score:         80%
 
 certifications:
   - ASP.NET Core MVC    →  Udemy      (2025)
-  - Machine Learning    →  Coursera   (2021)
 ```
 
 <br/>
