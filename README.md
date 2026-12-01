@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SubashCSE1721/SubashCSE1721/main/banner.svg" width="100%" alt="Subash M — Senior .NET Developer"/>
+  <img src="https://raw.githubusercontent.com/SubashCSE1721/SubashCSE1721/main/banner.svg" width="100%" alt="Subash M — .NET Backend Developer"/>
 </div>
 
 <br/>
@@ -20,9 +20,18 @@
 
 > *"I don't count lines of code. I count hours saved."*
 
-I'm a backend-focused .NET developer who's spent ~5 years inside **healthcare IT**, automating the kind of painful, repetitive processes that cost teams entire workdays. Every system I ship is measured by one thing — **real impact on real workflows**.
+I'm a **.NET backend developer** with 5+ years in **healthcare IT**, building automation tools and APIs that remove repetitive manual work from billing, reporting and patient-management workflows.
 
-I've built 12+ tools from scratch, owned full SDLCs, and kept regression defects at zero across quarterly releases. Now I'm looking to bring that same precision to a **product-based company** with a bigger scope.
+I've delivered 12+ automation solutions end to end, from requirements through deployment and post-release support, using **C#, ASP.NET Core Web API, Entity Framework Core and MySQL**, with Azure DevOps CI/CD in an Agile/Scrum team. I'm open to .NET backend roles where I can work on larger-scale products.
+
+<br/>
+
+## &nbsp;`// experience`
+
+| Role | Company | Period |
+|------|---------|--------|
+| **Software Developer** | Acurus Solutions (Healthcare IT), Chennai | Jun 2024 – Present |
+| **Junior Software Developer** | Acurus Solutions (Healthcare IT), Chennai | Jun 2021 – May 2024 |
 
 <br/>
 
@@ -37,6 +46,7 @@ I've built 12+ tools from scratch, owned full SDLCs, and kept regression defects
 C#          ████████████  primary
 VB.NET      ████████░░░░  proficient
 Python      ██████░░░░░░  working knowledge
+SQL         ████████░░░░  proficient
 ```
 
 </td>
@@ -45,22 +55,23 @@ Python      ██████░░░░░░  working knowledge
 **Backend**
 ```
 ASP.NET Core  ████████████
-.NET Core 6/7 ████████████
-Entity Framework ████████░░
+.NET 6/7      ████████████
 Web API       ████████████
+Entity Framework ████████░░
 WinForms      ███████░░░░░
 ```
 
 </td>
 <td valign="top" width="33%">
 
-**Data & Cloud**
+**Data, Cloud & Testing**
 ```
 MySQL          ████████████
 Stored Procs   █████████░░░
-Azure DevOps   ███████░░░░░
-CI/CD          ███████░░░░░
 LINQ           ████████░░░░
+Azure DevOps   ███████░░░░░
+Azure App Svc  ███████░░░░░
+Selenium/NUnit ████████░░░░
 ```
 
 </td>
@@ -70,7 +81,7 @@ LINQ           ████████░░░░
 <div align="center">
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![ASP.NET](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
@@ -91,56 +102,65 @@ LINQ           ████████░░░░
 ## &nbsp;`// what_i_shipped`
 
 <details>
-<summary><b>⚡ Batch Automation System</b> &nbsp;—&nbsp; <code>C# · .NET Core 6 · MySQL · WinForms</code></summary>
+<summary><b>⚡ Batch Automation System</b> &nbsp;—&nbsp; <code>C# · .NET 6 · MySQL · WinForms</code> &nbsp;·&nbsp; Team of 2 · 2022–23</summary>
 <br/>
-A full end-to-end batch processing pipeline that replaced a 2-hour manual daily workflow with a 40-minute automated run. Deployed across multiple healthcare teams with zero rollbacks.
+An end-to-end batch processing pipeline that replaced a 2-hour manual workflow with a 40-minute automated run.
 
-**Impact →** `85–90% manual effort eliminated` &nbsp;|&nbsp; `3× throughput improvement`
+**Impact →** `85–90% manual effort eliminated` &nbsp;|&nbsp; `2 hrs → 40 min`
 <br/><br/>
 </details>
 
 <details>
-<summary><b>🏥 HIM – PALISADES</b> &nbsp;—&nbsp; <code>C# · VB.NET · MySQL</code></summary>
+<summary><b>🏥 HIM – Palisades Patient Management</b> &nbsp;—&nbsp; <code>C# · VB.NET · MySQL</code> &nbsp;·&nbsp; Team of 5 · 2021–22</summary>
 <br/>
-Patient management system handling 10,000+ records. Optimised queries and redesigned the data retrieval layer, cutting load times significantly and reducing support escalations.
+Patient management system handling 10,000+ records. Optimised queries and the data retrieval layer, cutting load times and reducing support tickets.
 
 **Impact →** `70% faster data retrieval` &nbsp;|&nbsp; `40% fewer support tickets`
 <br/><br/>
 </details>
 
 <details>
-<summary><b>📦 Shipment Generation Tool</b> &nbsp;—&nbsp; <code>VB.NET · MySQL</code></summary>
+<summary><b>⏱️ HIM Employee Time Tracker</b> &nbsp;—&nbsp; <code>C# · VB.NET</code> &nbsp;·&nbsp; Solo · 2025–26</summary>
 <br/>
-Automated a file-generation process that used to take 45–60 minutes of manual effort. The tool runs it end-to-end in under 5 minutes with near-perfect accuracy.
+An application that captures production and break hours, used by the HIM department to calculate each employee's productivity.
 
-**Impact →** `45–60 min → under 5 min` &nbsp;|&nbsp; `98% accuracy`
+**Impact →** `Productivity calculated from captured hours, per employee`
 <br/><br/>
 </details>
 
 <details>
-<summary><b>📊 RCM Health Plan Report Generator</b> &nbsp;—&nbsp; <code>VB.NET · MySQL · Excel Automation</code></summary>
+<summary><b>📦 Shipment Generation Tool</b> &nbsp;—&nbsp; <code>.NET · VB.NET · MySQL</code> &nbsp;·&nbsp; Solo · 2023</summary>
 <br/>
-Automated Excel report generation for revenue cycle management, cutting the full turnaround cycle by 90% while measurably improving output accuracy.
+Automated a shipment file-generation process that used to take 45–60 minutes of manual effort. It now runs end to end in under 5 minutes.
+
+**Impact →** `45–60 min → under 5 min` &nbsp;|&nbsp; `98% report accuracy`
+<br/><br/>
+</details>
+
+<details>
+<summary><b>📊 RCM Health Plan Report Generator</b> &nbsp;—&nbsp; <code>VB.NET · MySQL · Excel Automation</code> &nbsp;·&nbsp; Team of 3 · 2023–24</summary>
+<br/>
+Automated the Excel reporting pipeline for revenue cycle management, cutting turnaround time and improving output accuracy.
 
 **Impact →** `90% faster turnaround` &nbsp;|&nbsp; `30–35% accuracy improvement`
 <br/><br/>
 </details>
 
 <details>
-<summary><b>🤖 Telegram Attendance Bot</b> &nbsp;—&nbsp; <code>C# · Selenium · Telegram Bot API</code></summary>
+<summary><b>💬 Text Request Automation</b> &nbsp;—&nbsp; <code>C# · Selenium WebDriver</code> &nbsp;·&nbsp; Solo · 2024</summary>
 <br/>
-Monitors Keka biometric check-ins in real time and fires instant Telegram alerts on every check-in and check-out event. Zero manual tracking required.
+Selenium-driven tool that automated the patient communication workflow, removing manual outreach and missed contacts.
 
-**Impact →** `Real-time alerts` &nbsp;|&nbsp; `100% manual tracking eliminated`
+**Impact →** `Manual outreach eliminated`
 <br/><br/>
 </details>
 
 <details>
-<summary><b>💬 Text Request Automation</b> &nbsp;—&nbsp; <code>C# · Selenium WebDriver</code></summary>
+<summary><b>🤖 Telegram Keka Attendance Bot</b> &nbsp;—&nbsp; <code>C# · Selenium · Telegram Bot API</code> &nbsp;·&nbsp; Solo · 2024</summary>
 <br/>
-Selenium-driven outreach tool that handles bulk messaging workflows end-to-end. Removed all manual effort from the communication pipeline.
+Monitors Keka HR biometric data and sends real-time Telegram alerts on every check-in and check-out.
 
-**Impact →** `100% manual outreach eliminated`
+**Impact →** `Real-time alerts` &nbsp;|&nbsp; `Manual tracking removed`
 <br/><br/>
 </details>
 
@@ -150,8 +170,7 @@ Selenium-driven outreach tool that handles bulk messaging workflows end-to-end. 
 
 | Repo | What it does | Stack |
 |------|-------------|-------|
-| [**TaskFlowApi**](https://github.com/SubashCSE1721/TaskFlowApi) | RESTful task-management API with Repository pattern, DI, and Swagger docs | `C#` `ASP.NET Core Web API` `EF Core` |
-| [**InventoryLinqDemo**](https://github.com/SubashCSE1721/InventoryLinqDemo) | LINQ-driven inventory service — filtering, grouping, aggregation — with 9 xUnit tests | `C#` `LINQ` `xUnit` |
+| [**TaskFlowApi**](https://github.com/SubashCSE1721/TaskFlowApi) | RESTful task-management API with Repository pattern, DI, full CRUD and Swagger docs | `C#` `ASP.NET Core Web API` `EF Core` |
 | [**SeleniumTestAutomation**](https://github.com/SubashCSE1721/SeleniumTestAutomation) | Page Object Model test suite, 11 tests, wired to a GitHub Actions CI pipeline | `Selenium WebDriver` `NUnit` `CI/CD` |
 
 <br/>
@@ -186,6 +205,10 @@ score:         80%
 
 certifications:
   - ASP.NET Core MVC    →  Udemy      (2025)
+
+languages:
+  - Tamil (Native)
+  - English (Professional)
 ```
 
 <br/>
@@ -194,7 +217,6 @@ certifications:
 
 ```
 📧  msubash45678@gmail.com
-📞  +91-86678 56955
 📍  Chennai, Tamil Nadu
 🔗  linkedin.com/in/subash-m-0a62a0214
 🌐  subash-advanced-portfolio.vercel.app
